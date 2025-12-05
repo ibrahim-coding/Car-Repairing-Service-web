@@ -1,0 +1,197 @@
+/* ==============================
+   GLOBAL STYLES
+============================== */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f0f3ff 0%, #e3e8ff 100%);
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* ==============================
+   CONTAINER
+============================== */
+.signup-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* ==============================
+   CARD
+============================== */
+.signup-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  max-width: 450px;
+  width: 100%;
+  transition: all 0.3s ease;
+}
+
+.signup-card:hover {
+  transform: translateY(-3px);
+}
+
+/* ==============================
+   HEADER
+============================== */
+.signup-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.signup-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #2d2f3a;
+  margin-bottom: 8px;
+}
+
+.signup-subtitle {
+  font-size: 15px;
+  color: #777;
+  
+}
+
+/* ==============================
+   FORM
+============================== */
+.form-row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.form-row div {
+  flex: 1;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1.5px solid #ccc;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-input:focus {
+  border-color: #4a6cf7;
+  box-shadow: 0 0 5px rgba(74, 108, 247, 0.4);
+}
+
+/* Error State */
+.form-input.error {
+  border-color: #e74c3c;
+}
+
+.error-message {
+  color: #e74c3c;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+/* ==============================
+   BUTTON
+============================== */
+.submit-button {
+  width: 100%;
+  background: #4a6cf7;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.submit-button:hover {
+  background: #3d5ae0;
+  transform: scale(1.02);
+}
+
+/* ==============================
+   SUCCESS STATE
+============================== */
+.success-container {
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.success-icon {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.success-checkmark {
+  width: 60px;
+  height: 60px;
+  stroke: #4caf50;
+  stroke-width: 2.5px;
+}
+
+.success-title {
+  color: #4caf50;
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.success-message {
+  color: #555;
+  font-size: 15px;
+}
+
+/* ==============================
+   LOGIN LINK
+============================== */
+.login-link {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 14px;
+  color: #555;
+}
+
+.login-link a {
+  color: #4a6cf7;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
+
+/* ==============================
+   RESPONSIVE
+============================== */
+@media (max-width: 480px) {
+  .signup-card {
+    padding: 30px 20px;
+  }
+
+  .form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+}
